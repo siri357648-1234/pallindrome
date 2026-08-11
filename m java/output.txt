@@ -1,0 +1,2 @@
+Enter a word or sentence: Madam
+"Madam" is a palindrome.
